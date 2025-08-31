@@ -1,0 +1,15 @@
+<web-app>
+    <welcome-file-list>
+        <welcome-file>page.html</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>CheckCapitalApp</servlet-name>
+        <servlet-class>com.technorbit.servlet.CapitalServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CheckCapitalApp</servlet-name>
+        <url-pattern>/CapitalUrl</url-pattern>
+    </servlet-mapping>
+</web-app>

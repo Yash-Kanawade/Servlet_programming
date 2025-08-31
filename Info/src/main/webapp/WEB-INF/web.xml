@@ -1,0 +1,15 @@
+<web-app>
+    <welcome-file-list>
+        <welcome-file>info.html</welcome-file>
+    </welcome-file-list>
+
+    <servlet>
+        <servlet-name>Info</servlet-name>
+        <servlet-class>com.Info</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Info</servlet-name>
+        <url-pattern>/checkurl</url-pattern>
+    </servlet-mapping>
+</web-app>

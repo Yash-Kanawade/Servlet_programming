@@ -1,0 +1,11 @@
+<web-app>
+<servlet>
+<servlet-name>Marriage_app</servlet-name>
+<servlet-class>com.tot.MarriageApp</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>Marriage_app</servlet-name>
+<url-pattern>/checkurl</url-pattern>
+</servlet-mapping>
+</web-app>
